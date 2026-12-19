@@ -1,0 +1,12 @@
+{
+  "versao": "0.0.19",
+  "pc": "0.0.19",
+  "setup": "Cifras-Ibaluze-Setup-0.0.19.exe",
+  "setupUrl": "https://github.com/ibaluze/cifras/releases/download/v0.0.19/Cifras-Ibaluze-Setup-0.0.19.exe",
+  "setupTamanho": 81835335,
+  "setupSha256": "3e29b0e6dcff00c51c729b74693b25534064c13c7068c8d6826f1d34aaff5767",
+  "celular": 19,
+  "apk": "CifrasIbaluze.apk",
+  "apkUrl": "https://github.com/ibaluze/cifras/releases/download/v0.0.19/CifrasIbaluze.apk",
+  "apkTamanho": 3841622
+}
