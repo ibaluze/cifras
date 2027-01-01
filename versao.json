@@ -9,7 +9,7 @@
   "apk": "CifrasIbaluze.apk",
   "apkUrl": "https://github.com/ibaluze/cifras/releases/download/v0.0.22/CifrasIbaluze.apk",
   "apkTamanho": 3864385,
-  "gpui": "0.1.2",
-  "gpuiUrl": "https://github.com/ibaluze/cifras/releases/download/gpui-v0.1.2/Cifras-Ibaluze-GPUI-Setup-0.1.2.exe",
-  "gpuiSha256": "fbc2f6caa94908f3de6939224b386714caca53a17c546b7bfdf6a9b961ff5698"
+  "gpui": "0.1.3",
+  "gpuiUrl": "https://github.com/ibaluze/cifras/releases/download/gpui-v0.1.3/Cifras-Ibaluze-GPUI-Setup-0.1.3.exe",
+  "gpuiSha256": "95b16435b393da1a03db9a8c848986eb04e57f3b34293686c6a897de4b25ab76"
 }
