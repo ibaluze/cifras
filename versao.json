@@ -1,0 +1,15 @@
+{
+  "versao": "0.0.22",
+  "pc": "0.0.22",
+  "setup": "Cifras-Ibaluze-Setup-0.0.22.exe",
+  "setupUrl": "https://github.com/ibaluze/cifras/releases/download/v0.0.22/Cifras-Ibaluze-Setup-0.0.22.exe",
+  "setupTamanho": 81836854,
+  "setupSha256": "23394fe0b14977d4ad981dc6a103bec914c3e7ce05d97e5c71842778551eee6e",
+  "celular": 22,
+  "apk": "CifrasIbaluze.apk",
+  "apkUrl": "https://github.com/ibaluze/cifras/releases/download/v0.0.22/CifrasIbaluze.apk",
+  "apkTamanho": 3864385,
+  "gpui": "0.1.2",
+  "gpuiUrl": "https://github.com/ibaluze/cifras/releases/download/gpui-v0.1.2/Cifras-Ibaluze-GPUI-Setup-0.1.2.exe",
+  "gpuiSha256": "fbc2f6caa94908f3de6939224b386714caca53a17c546b7bfdf6a9b961ff5698"
+}
